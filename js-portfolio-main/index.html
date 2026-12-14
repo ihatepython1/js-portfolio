@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five browser projects — Noppawit Putthanbut</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Thai:wght@400;500;600;700;800;900&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="portfolio.css?v=layout5">
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to projects</a>
+<div class="ambient" aria-hidden="true"></div><div class="progress" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main navigation"><a class="wordmark" href="#top" aria-label="Poon home">P<span> / </span>P.</a><div class="nav-links"><a href="#top" class="active">Home</a><a href="#about">About</a><a href="#work">Work <span>05</span></a></div><div class="nav-right"><time id="clock" aria-label="Time in Thailand">THAILAND</time><button id="language" type="button" aria-label="เปลี่ยนเป็นภาษาไทย" lang="th">ไทย</button><button id="motion" type="button" aria-pressed="false" aria-label="Pause animations">Ⅱ</button></div></nav>
+<div class="page">
+<header class="hero">
+<div class="hero-top"><p class="eyebrow">INDEPENDENT EXPLORATIONS / JAVASCRIPT</p><span class="edition">PORTFOLIO — 01</span></div>
+<div class="headline-row first"><p class="hello">HI, I'M<br><strong>NOPPAWIT<br>PUTTHANBUT.</strong><br>YOU CAN CALL ME POON.</p><div class="display">MY <span class="asterisk" aria-hidden="true">✳</span></div></div>
+<div class="headline-row"><div class="display">DIGITAL</div><span class="code-mark" aria-hidden="true">&lt;/&gt;</span></div>
+<div class="headline-row last"><div class="display">WORK<span class="period">.</span></div><p class="hero-caption">WEB APPS &amp; EXPERIMENTS<br>BY NOPPAWIT PUTTHANBUT<br><span>BUILT WITH JAVASCRIPT.</span></p><a class="round-link" href="#work" aria-label="Explore the five projects">↘</a></div>
+<h1 class="hero-subtitle">Five things a browser can do without any libraries</h1>
+<div class="hero-bottom"><span><i></i> BUILT FROM THE BROWSER UP</span><span>LAMPANG, THAILAND</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
+</header>
+<section class="about reveal" id="about" aria-labelledby="about-title"><div><p class="eyebrow">01 / THE APPROACH</p><h2 id="about-title">Small files.<br>Big possibilities<span>.</span></h2></div><div class="about-copy">    <p>Each project below is one HTML file with hand-written JavaScript — no framework, no build step, no dependencies. They cover the parts of front-end work I find most interesting: application state, algorithms, pixels, and sound.</p>
+    <p>Behind them sits one Node server built the same way, from <code>node:</code> builtins only: its own router, its own PNG and WAV encoders, its own WebSocket implementation, and worker threads for the heavy work. Open any app without it and everything still runs; start it and each app gains a backend.</p>
+    <p class="status" id="status">Checking for a backend on this origin…</p>
+    <p class="meta">Noppawit Putthanbut (Poon) · Lampang, Thailand · <a href="https://ihatepython1.github.io">ihatepython1.github.io</a></p>
+</div></section>
+<div class="ticker" aria-hidden="true"><div>STATE & DATA <span>✳</span> ALGORITHMS <span>✳</span> PIXELS <span>✳</span> SOUND <span>✳</span> STATE & DATA <span>✳</span> ALGORITHMS <span>✳</span> PIXELS <span>✳</span> SOUND <span>✳</span></div></div>
+<section class="work-heading reveal" id="work" aria-labelledby="work-title"><p class="eyebrow">02 / SELECTED WORK</p><div><h2 id="work-title">Made to be<br><em>played with.</em></h2><p>Five experiments.<br>One HTML file per app.<br>Open one. See what happens. ↙</p></div></section>
+
+  <div class="list">
+    <a class="item reveal" href="shelf/" style="--tint:#b38400" aria-labelledby="project-1"><div class="project-meta"><span>PROJECT / 01</span><span>OPEN APP ↗</span></div><div class="project-visual" aria-hidden="true"><span class="visual-label">INVENTORY / ORGANIZED</span>
+      <svg class="thumb" viewBox="0 0 92 66" aria-hidden="true">
+        <rect width="92" height="66" fill="#fff"/>
+        <rect x="0" y="0" width="92" height="13" fill="#12171f"/>
+        <g fill="#e8b10a"><rect x="8" y="20" width="26" height="6"/><rect x="8" y="32" width="40" height="6"/></g>
+        <g fill="#d6dce2"><rect x="38" y="20" width="46" height="6"/><rect x="52" y="32" width="32" height="6"/>
+          <rect x="8" y="44" width="76" height="6"/><rect x="8" y="56" width="54" height="6"/></g>
+        <rect x="0" y="44" width="3" height="6" fill="#c8442f"/>
+      </svg></div><div class="project-copy"><h2 id="project-1">Shelf — stock control</h2>
+        <p>An inventory tool for a small retail shop: reorder alerts, sortable columns, CSV import and export, and an undo that actually works. Data lives in the browser.</p>
+        <p class="extra">With the server: SQLite storage, live sync across tabs, stock movement log.</p>
+        <div class="tags"><span>State &amp; data</span><span>localStorage</span><span>CSV parser</span><span>SQLite</span><span>WebSocket</span></div>
+      </div>
+    </a>
+
+    <a class="item reveal" href="pathfinder/" style="--tint:#d14836" aria-labelledby="project-2"><div class="project-meta"><span>PROJECT / 02</span><span>OPEN APP ↗</span></div><div class="project-visual" aria-hidden="true"><span class="visual-label">FIND YOUR OWN WAY</span>
+      <svg class="thumb" viewBox="0 0 92 66" aria-hidden="true">
+        <rect width="92" height="66" fill="#fff"/>
+        <g fill="#cfe0e8"><rect x="12" y="18" width="42" height="30"/></g>
+        <g fill="#26303a"><rect x="24" y="6" width="6" height="30"/><rect x="48" y="30" width="6" height="30"/>
+          <rect x="66" y="12" width="6" height="24"/></g>
+        <path d="M8 54 L18 54 L18 30 L38 30 L38 48 L60 48 L60 18 L84 18" fill="none" stroke="#d14836" stroke-width="3"/>
+        <g stroke="#dfe3e0" stroke-width="1">
+          <path d="M0 12H92M0 24H92M0 36H92M0 48H92M12 0V66M24 0V66M36 0V66M48 0V66M60 0V66M72 0V66M84 0V66"/></g>
+      </svg></div><div class="project-copy"><h2 id="project-2">Pathfinder — search visualizer</h2>
+        <p>A*, Dijkstra, breadth-first, greedy and depth-first running on the same grid, so you can see how much of the map each one bothers to look at. Includes a maze generator and weighted terrain.</p>
+        <p class="extra">With the server: all five benchmarked over seeded mazes in a worker pool.</p>
+        <div class="tags"><span>Algorithms</span><span>Canvas 2D</span><span>Binary heap</span><span>worker_threads</span></div>
+      </div>
+    </a>
+
+    <a class="item reveal" href="imagelab/" style="--tint:#1d6a72" aria-labelledby="project-3"><div class="project-meta"><span>PROJECT / 03</span><span>OPEN APP ↗</span></div><div class="project-visual" aria-hidden="true"><span class="visual-label">A DIFFERENT PERSPECTIVE</span>
+      <svg class="thumb" viewBox="0 0 92 66" aria-hidden="true">
+        <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#12395e"/><stop offset=".6" stop-color="#e08a4a"/><stop offset="1" stop-color="#f3cfa0"/>
+        </linearGradient></defs>
+        <rect width="46" height="66" fill="url(#sky)"/>
+        <rect x="46" width="46" height="66" fill="#7a7a7a"/>
+        <path d="M46 0h46v66H46z" fill="url(#sky)" opacity=".35"/>
+        <path d="M0 44 Q23 30 46 42 L46 66 L0 66Z" fill="#3a3146"/>
+        <path d="M46 42 Q69 30 92 42 L92 66 L46 66Z" fill="#1d6a72"/>
+        <rect x="45" width="2" height="66" fill="#fff"/>
+      </svg></div><div class="project-copy"><h2 id="project-3">Image Lab — pixel processing</h2>
+        <p>Brightness, contrast and gamma through a lookup table; blur, sharpen, emboss and Sobel edges through hand-written 3×3 convolution. Live RGB histogram and a before/after split.</p>
+        <p class="extra">With the server: full-resolution pass in a worker, PNG from a hand-written encoder.</p>
+        <div class="tags"><span>Graphics</span><span>ImageData</span><span>Convolution</span><span>PNG encoder</span></div>
+      </div>
+    </a>
+
+    <a class="item reveal" href="sequencer/" style="--tint:#e2621c" aria-labelledby="project-4"><div class="project-meta"><span>PROJECT / 04</span><span>OPEN APP ↗</span></div><div class="project-visual" aria-hidden="true"><span class="visual-label">MAKE SOME NOISE</span>
+      <svg class="thumb" viewBox="0 0 92 66" aria-hidden="true">
+        <rect width="92" height="66" fill="#d9d5cc"/>
+        <rect width="92" height="12" fill="#c8c4ba"/>
+        <g fill="#e6e2da">
+          <rect x="6" y="18" width="8" height="8"/><rect x="18" y="18" width="8" height="8"/><rect x="30" y="18" width="8" height="8"/>
+          <rect x="42" y="18" width="8" height="8"/><rect x="54" y="18" width="8" height="8"/><rect x="66" y="18" width="8" height="8"/>
+          <rect x="78" y="18" width="8" height="8"/>
+          <rect x="6" y="32" width="8" height="8"/><rect x="18" y="32" width="8" height="8"/><rect x="30" y="32" width="8" height="8"/>
+          <rect x="42" y="32" width="8" height="8"/><rect x="54" y="32" width="8" height="8"/><rect x="66" y="32" width="8" height="8"/>
+          <rect x="78" y="32" width="8" height="8"/>
+          <rect x="6" y="46" width="8" height="8"/><rect x="18" y="46" width="8" height="8"/><rect x="30" y="46" width="8" height="8"/>
+          <rect x="42" y="46" width="8" height="8"/><rect x="54" y="46" width="8" height="8"/><rect x="66" y="46" width="8" height="8"/>
+          <rect x="78" y="46" width="8" height="8"/>
+        </g>
+        <g fill="#e2621c"><rect x="6" y="18" width="8" height="8"/><rect x="42" y="18" width="8" height="8"/></g>
+        <g fill="#efa42b"><rect x="30" y="32" width="8" height="8"/><rect x="78" y="32" width="8" height="8"/></g>
+        <g fill="#c9b489"><rect x="18" y="46" width="8" height="8"/><rect x="54" y="46" width="8" height="8"/><rect x="66" y="46" width="8" height="8"/></g>
+      </svg></div><div class="project-copy"><h2 id="project-4">Pulse-16 — step sequencer</h2>
+        <p>A drum machine that ships no audio files: every kick, hat and clap is built from oscillators and noise at play time, scheduled ahead of the clock so the timing holds steady. Patterns save into the URL.</p>
+        <p class="extra">With the server: offline WAV render, saved patterns, live jam room.</p>
+        <div class="tags"><span>Web Audio</span><span>Synthesis</span><span>Lookahead clock</span><span>WAV encoder</span></div>
+      </div>
+    </a>
+
+    <a class="item reveal" href="tour/" style="--tint:#ea580c" aria-labelledby="project-5"><div class="project-meta"><span>PROJECT / 05</span><span>OPEN PAGE ↗</span></div><div class="project-visual" aria-hidden="true"><span class="visual-label">PACK YOUR BAGS</span>
+      <svg class="thumb" viewBox="0 0 92 66" aria-hidden="true">
+        <defs><linearGradient id="tour-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0b3c64"/><stop offset=".6" stop-color="#1679b0"/><stop offset="1" stop-color="#fbbf24"/>
+        </linearGradient></defs>
+        <rect width="92" height="66" fill="url(#tour-sky)"/>
+        <circle cx="64" cy="40" r="8" fill="#fff1b8"/>
+        <path d="M50 44q4-20 10-21t8 10q3-6 6-6t4 17z" fill="#2f6b4f"/>
+        <path d="M74 44q3-26 9-28t9 10v18z" fill="#1c4a3c"/>
+        <rect y="43" width="92" height="23" fill="#0e6a9a"/>
+        <path d="M56 46h20M60 50h12" stroke="#ffe7a3" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M14 54q2 4 6 4h22q4 0 6-6z" fill="#7a3e1d"/>
+        <path d="M24 54v-5h14v5" fill="#f4e2c2"/><path d="M22 49h18l-2-2H24z" fill="#ea580c"/>
+      </svg></div><div class="project-copy"><h2 id="project-5">Fahkram Tour — travel landing page</h2>
+        <p>A Thai-language tour company site: illustrated hero, trip search and category filters, a day-by-day itinerary, FAQ, and a booking dialog that totals the price. Every scene is hand-drawn SVG; brand and prices are sample data.</p>
+        <div class="tags"><span>UI design</span><span>Responsive</span><span>Inline SVG</span><span>Dark mode</span></div>
+      </div>
+    </a>
+  </div>
+
+  <footer><div class="footer-top"><p class="eyebrow">KEEP EXPLORING</p><a href="https://ihatepython1.github.io">Built with curiosity<span>↗</span></a></div><div class="footer-bottom"><span>© NOPPAWIT PUTTHANBUT · POON</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+
+
+</div>
+<script src="portfolio.js?v=thai1" defer></script>
+<script src="language.js?v=thai3" defer></script><script src="hero-motion.js?v=3" defer></script></body>
+</html>
