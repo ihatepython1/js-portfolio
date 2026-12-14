@@ -15,6 +15,7 @@ node --test                # 51 tests, no install needed
 | [Pathfinder](pathfinder/) | Five search algorithms animated on a grid | Benchmarks all five over dozens of seeded mazes in a worker pool |
 | [Image Lab](imagelab/) | Pixel editing on a downscaled preview | Full-resolution pass in a worker, PNG written by a hand-rolled encoder |
 | [Pulse-16](sequencer/) | 8-voice drum machine synthesized in Web Audio | Offline WAV render, short-code pattern sharing, live jam room |
+| [Fahkram Tour](tour/) | Thai tour company landing page: trip search, filters, itinerary, booking dialog (sample data) | — (static page) |
 
 ---
 

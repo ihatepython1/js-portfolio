@@ -55,7 +55,7 @@ test("health reports storage driver and worker pools", async () => {
 });
 
 test("the front ends are served as static files", async () => {
-  for (const path of ["/", "/shelf/", "/pathfinder/", "/imagelab/", "/sequencer/"]) {
+  for (const path of ["/", "/shelf/", "/pathfinder/", "/imagelab/", "/sequencer/", "/tour/"]) {
     const r = await api(path);
     assert.equal(r.status, 200, path);
     assert.match(r.headers.get("content-type"), /text\/html/);
